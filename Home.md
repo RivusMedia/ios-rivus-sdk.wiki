@@ -1,7 +1,7 @@
 # Welcome to the Rivus iOS SDK wiki!
 
 ###Q: Who is Rivus Media Inc. ?
-**A:** Rivus Media Inc. is a startup based in California aiming to offer higher eCPM and while guaranteeing you higher fill rate than competition through choice-based advertising. Rivus targets both **publishers** and **advertisers**. For more information please visit [our website.](rivusmedia.com)
+**A:** Rivus Media Inc. is a startup based in California aiming to offer higher eCPM and while guaranteeing you higher fill rate than competition through choice-based advertising. Rivus targets both **publishers** and **advertisers**. For more information, please visit [our website.](rivusmedia.com)
 
 ###Q: How to get started and monetize your app ?
 **A:** At this point we are in closed beta therefore if you don't have your Publisher Id, please get in touch with Elise &lt;elise@rivusmedia.com&gt; to have it setup.
