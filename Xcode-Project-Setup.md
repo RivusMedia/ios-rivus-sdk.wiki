@@ -1,0 +1,27 @@
+## 1. Add Framework and Bundle 
+
+Download the SDK folder and drag it onto your Xcode project target
+
+![Add Framework to Project](https://s3-us-west-1.amazonaws.com/rivus/Rivus-XCode-Screenshot-001.png)
+
+## 2. Add iOS frameworks to your project's **Build Phases > Link Binary with Libraries** 
+
+- AdSupport (required for Reporting)
+- AVFoundation
+- CoreImage
+- CoreGraphics
+- CoreMedia
+- CoreTelephony (required for Reporting)
+- MediaPlayer
+- QuartzCore
+- StoreKit (required to keep the user in the app when downloading Advertiser app)
+- SystemConfiguration (required for Reporting)
+- libicucore.dylib
+
+## 3. Add following flag(s) to the project's **Target > Build Settings > Linking > Other Linker Flags**:
+
+- -ObjC
+
+This flag is needed to correctly link categories used in the RivusSDK.framework. If you skip this step then you will get crashes when the SDK tries to access categories.
+
+
