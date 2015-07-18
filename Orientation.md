@@ -20,4 +20,6 @@ If your app requires only portrait orientation, implement the orientation logic 
 
 Next Steps
 ----------
-You can read more about handling orientation at Apple's iOS developer docs: https://developer.apple.com/library/ios/featuredarticles/ViewControllerPGforiPhoneOS/RespondingtoDeviceOrientationChanges/RespondingtoDeviceOrientationChanges.html
+You can read more about handling orientation at Apple's iOS developer docs:
+
+https://developer.apple.com/library/ios/featuredarticles/ViewControllerPGforiPhoneOS/RespondingtoDeviceOrientationChanges/RespondingtoDeviceOrientationChanges.html
