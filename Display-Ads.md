@@ -57,4 +57,4 @@ There are 2 optional methods:
 Next Steps
 ----------
 
-You're ready to monetize! Please login to the Rivus dashboard and view your reports in real time. You can also look at additional topics, such Orientation to further ensure a great experience for your users.
+You're ready to monetize! Please login to the Rivus dashboard and view your reports in real time. You can also look at additional topics, such as [Orientation](https://github.com/RivusMedia/ios-rivus-sdk/wiki/Orientation) to further ensure a great experience for your users.
