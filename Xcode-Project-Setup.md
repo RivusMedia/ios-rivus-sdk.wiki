@@ -1,10 +1,10 @@
-## 1. Add Framework and Bundle 
+### 1. Add Framework and Bundle 
 
 Download the SDK folder and drag it onto your Xcode project target
 
 ![Add Framework to Project](https://s3-us-west-1.amazonaws.com/rivus/Rivus-XCode-Screenshot-001.png)
 
-## 2. Add iOS frameworks to your project's **Build Phases > Link Binary with Libraries** 
+### 2. Add iOS frameworks to your project's **Build Phases > Link Binary with Libraries** 
 
 - AdSupport (required for Reporting)
 - AVFoundation
@@ -18,7 +18,7 @@ Download the SDK folder and drag it onto your Xcode project target
 - SystemConfiguration (required for Reporting)
 - libicucore.dylib
 
-## 3. Add following flag(s) to the project's **Target > Build Settings > Linking > Other Linker Flags**:
+### 3. Add following flag(s) to the project's **Target > Build Settings > Linking > Other Linker Flags**:
 
 - -ObjC
 
