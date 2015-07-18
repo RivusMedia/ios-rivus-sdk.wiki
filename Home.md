@@ -1,10 +1,14 @@
-# Welcome to the Rivus iOS SDK wiki!
+Rivus iOS SDK
+=============
 
-###Q: Who is Rivus Media Inc. ?
-**A:** Rivus Media Inc. is a startup based in California aiming to offer higher eCPM and while guaranteeing you higher fill rate than competition through choice-based advertising. Rivus targets both **publishers** and **advertisers**. For more information, please visit [our website.](rivusmedia.com)
+Rivus experience delivers choice based HD video ads for iOS platforms. The iOS SDK allows integration of choice based ad-units in your app. Displaying choices to the user increases their likelihood of selecting an HD video to their liking and completely watching it. The ability to make a choice multiplies video completion and click through rates. This directly affects your revenue potential for the same set of impressions.
 
-###Q: How to get started and monetize your app ?
-**A:** At this point we are in closed beta therefore if you don't have your Publisher Id, please get in touch with Elise &lt;elise@rivusmedia.com&gt; to have it setup.
+Rivus iOS SDK is available for native iOS apps, Cocos2D-X 2.2.6, Cocos2D-X 3.4, and Unity 5 platforms. The integration procedure is a simple three step process:
 
-###Q: How to see the SDK in action ?
-**A:** Through our repository you will find a few game demos exhibiting the SDK in action. We currently support **native iOS applications** as well as popular game engines like **Unity** and **Cocos2D**.
+1. Integrate iOS SDK in your app.
+2. Identify instances within your app that benefit most from rewarded video.
+3. Monitor and tune your revenue through Rivus dashboard.
+
+Please follow the links on the right for detailed description of each step.
+
+At the moment we are in closed beta. If you don't have a publisher id, please reach out to Elise <elise@rivusmedia.com> to have that setup.  
