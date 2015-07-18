@@ -1,3 +1,5 @@
+![Rivus Logo](http://rivusmedia.com/files/uploads/logo.png =100x)
+
 Rivus iOS SDK
 =============
 
