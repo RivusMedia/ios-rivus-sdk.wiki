@@ -24,4 +24,4 @@ That's it! When the Rivus SDK is initialized, the SDK starts video caching in a 
 Next Steps
 ----------
 
-Now you're ready to take the user into the Rivus choice experience by displaying the controller. 
+Now you're ready to take the user into the Rivus choice experience by [displaying](https://github.com/RivusMedia/ios-rivus-sdk/wiki/Display-Ads) the controller. 
