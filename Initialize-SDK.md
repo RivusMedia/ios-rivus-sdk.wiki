@@ -2,7 +2,7 @@
 
 In your UIApplicationDelegate initialize Rivus SDK and optionally turn on logging:
 
-```
+```objc
 #import ​<RivusSDK/RMISDK.h> 
 
 @implementation​AppDelegate
