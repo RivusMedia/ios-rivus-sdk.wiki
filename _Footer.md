@@ -1,1 +1,0 @@
-![Rivus Logo](http://rivusmedia.com/files/uploads/logo.png)
