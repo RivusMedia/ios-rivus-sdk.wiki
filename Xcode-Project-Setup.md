@@ -31,4 +31,4 @@ This flag is needed to correctly link categories used in the RivusSDK.framework.
 Next Step
 ---------
 
-Now you must initialize and invoke the Rivus SDK in your code. 
+Now you must initialize and invoke the Rivus SDK in your code. You can start here. Sample code is also available, please feel free to download and get a feeling for it.
