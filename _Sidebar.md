@@ -10,5 +10,5 @@
 [initsdk]: https://github.com/RivusMedia/ios-rivus-sdk/wiki/Initialize-SDK
 [displayads]: https://github.com/RivusMedia/ios-rivus-sdk/wiki/Display-Ads
 [orientation]: https://github.com/RivusMedia/ios-rivus-sdk/wiki/Orientation
-[unity]: https://github.com/myproject/wiki/User-manual
-[cocos]: https://github.com/myproject/wiki/User-manual
+[unity]: https://github.com/RivusMedia/ios-rivus-sdk/wiki/Unity
+[cocos]: http://cocos2d-x.org
