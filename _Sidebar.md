@@ -1,0 +1,1 @@
+https://github.com/RivusMedia/ios-rivus-sdk/wiki/Xcode-Project-Setup
