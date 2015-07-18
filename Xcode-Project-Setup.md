@@ -28,4 +28,7 @@ Add following flag(s) to the project's **Target > Build Settings > Linking > Oth
 
 This flag is needed to correctly link categories used in the RivusSDK.framework. If you skip this step then you will get crashes when the SDK tries to access categories.
 
+Next Step
+---------
 
+Now you must initialize and invoke the Rivus SDK in your code. 
