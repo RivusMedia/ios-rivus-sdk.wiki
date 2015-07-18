@@ -18,3 +18,4 @@ Rivus SDK is initialized at UIApplicationDelegate's didFinishLaunchingWithOption
 }
 
 ```
+
