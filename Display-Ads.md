@@ -21,6 +21,6 @@ You must check `isReady` prior to displaying the Rivus Ad Unit. Rivus requires a
 
 ```
 if ([[RMISDK sdk] isReady]) {
-    [[RMISDK sdk] displayFromViewController:self withDelegate:self withTag:nil askUser:NO];
+    [[RMISDK sdk] displayFromViewController:self withDelegate:self withTag:@"RewardLevel1" askUser:NO];
 }
 ```
