@@ -2,7 +2,7 @@
 
 You must implement the `application:supportedInterfaceOrientationsForWindow:` in the AppDelegate. It is preferred that the `UIInterfaceOrientationMask` returned must include at least one landscape orientation since the landscape video play is most optimal user experience.
 
-```
+```objc
 // Must implement this method. Preferred to return atleast one landscape orientation.
 - (NSUInteger)application:(UIApplication *)application supportedInterfaceOrientationsForWindow:(UIWindow *)window {
     if (UI_USER_INTERFACE_IDIOM() == UIUserInterfaceIdiomPad) {
