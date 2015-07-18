@@ -2,7 +2,7 @@
 
 Import RMISDK.h and indicate support for RMISDKDelegate. Rivus Ad Unit is displayed using the following method:
 
-```
+```objc
 -(void)displayFromViewController:(UIViewController *)appViewController
                     withDelegate:(id<RMISDKDelegate>)delegate
                   withTag:(NSString *)tag
@@ -19,7 +19,7 @@ Use `NO` for `askUser`.
 
 You must check `isReady` prior to displaying the Rivus Ad Unit. Rivus requires at least 2 sponsor choices available for “instant play”. A typical implementation looks like:
 
-```
+```objc
 if ([[RMISDK sdk] isReady]) {
     [[RMISDK sdk] displayFromViewController:self withDelegate:self withTag:@"RewardLevel1" askUser:NO];
 }
@@ -29,7 +29,7 @@ if ([[RMISDK sdk] isReady]) {
 
 The `RMISDKDelegate` is informed of the events for the SDK lifecycle:
 
-```
+```objc
 @protocol RMISDKDelegate <NSObject>
 -(void)rivusUserIsSponsoredWithTag:(NSString *)tag;
 -(void)rivusUserDidCancelWithTag:(NSString *)tag;
