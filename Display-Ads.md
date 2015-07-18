@@ -51,5 +51,10 @@ There are 3 required delegate methods:
     - `RMIErrorCodeSystemError` System errors are incredible rare. If one happens, you may consider sponsoring the user anyway, since it is not their fault.
 
 There are 2 optional methods:
-- `rivusDidDisplayWithTag:`
+- `rivusDidDisplayWithTag:` This is when the ad-unit view is in progress.
 - `rivusUserDidChooseToSkipWithTag:` This is optional in the sense that it is relevant only when you are using the `askUser` feature.
+
+Next Steps
+----------
+
+You're ready to monetize! Please login to the Rivus dashboard and view your reports in real time. You can also look at additional topics, such Orientation to further ensure a great experience for your users.
