@@ -24,3 +24,32 @@ if ([[RMISDK sdk] isReady]) {
     [[RMISDK sdk] displayFromViewController:self withDelegate:self withTag:@"RewardLevel1" askUser:NO];
 }
 ```
+
+#### 2. Implement Delegate
+
+The `RMISDKDelegate` is informed of the events for the SDK lifecycle:
+
+```
+@protocol RMISDKDelegate <NSObject>
+-(void)rivusUserIsSponsoredWithTag:(NSString *)tag;
+-(void)rivusUserDidCancelWithTag:(NSString *)tag;
+-(void)rivusDidFailWithTag:(NSString *)tag withError:(NSError *)error;
+@optional
+-(void)rivusDidDisplayWithTag:(NSString *)tag;
+
+@end
+```
+
+There are 3 required delegate methods:
+
+- `rivusUserIsSponsoredWithTag:` (ie user was successfully sponsored). Implement code here to provide the user access to what you promised.
+- `rivusUserDidCancelWithTag:` (ie user was no sponsored). Handle appropriately.
+- `rivusDidFailWithTag:withError:` (ie a failure happened, `RMIErrorCode`). Failure handling is related to business rules and the user-experience you want in your app. Typical implementations will NOT sponsor the user if a failure occurred. Below are some guidelines depending on the type of error encountered:
+    - `RMIErrorCodeNotReadyWithEnoughChoices` This is a temporary and self-correcting situation. To avoid this error completely, check isReady prior to displaying Rivus Ad Unit.
+    - `RMIErrorCodeUnsupportedIosVersion` iOS version 6.0 and later are supported by Rivus. To avoid this error completely, check `isSupportedIosVersion` prior to displaying Rivus Ad Unit.
+    - `RMIErrorCodeNetworkUnreachable` Obviously, the user cannot be sponsored if the device is not connected to a network. Rivus will inform the user that “a network connection is required for sponsorships” prior to notifying the delegate.
+    - `RMIErrorCodeSystemError` System errors are incredible rare. If one happens, you may consider sponsoring the user anyway, since it is not their fault.
+
+There are 2 optional methods:
+- `rivusDidDisplayWithTag:`
+- `rivusUserDidChooseToSkipWithTag:` This is optional in the sense that it is relevant only when you are using the `askUser` feature.
