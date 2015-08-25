@@ -23,3 +23,7 @@ From a script component, select the Rivus pre-fab GameObject in your scene and i
 #### 5. Listener
 
 In the Rivus pre-fab, there’s a RivusEventListener, override any of the methods to capture RivusSDK events.
+
+#### 6. iOS Dependencies
+
+When publishing to iOS, add ```libicucore.dylib``` to **Build Phases > Link Binary with Libraries**
