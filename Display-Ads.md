@@ -5,8 +5,7 @@ Import RMISDK.h and indicate support for RMISDKDelegate. Rivus Ad Unit is displa
 ```objc
 -(void)displayFromViewController:(UIViewController *)appViewController
                     withDelegate:(id<RMISDKDelegate>)delegate
-                  withTag:(NSString *)tag
-                         askUser:(BOOL)askUser;
+                  withTag:(NSString *)tag;
 ```
 
 The `appViewController` is your ViewController from which Rivus Ad Unit is initiated.
@@ -21,7 +20,7 @@ You must check `isReady` prior to displaying the Rivus Ad Unit. Rivus requires a
 
 ```objc
 if ([[RMISDK sdk] isReady]) {
-    [[RMISDK sdk] displayFromViewController:self withDelegate:self withTag:@"RewardLevel1" askUser:NO];
+    [[RMISDK sdk] displayFromViewController:self withDelegate:self withTag:@"RewardLevel1"];
 }
 ```
 
