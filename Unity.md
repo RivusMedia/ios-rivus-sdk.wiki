@@ -26,4 +26,4 @@ In the Rivus pre-fab, there’s a RivusEventListener, override any of the method
 
 #### 6. iOS Dependencies
 
-When publishing to iOS, add ```libicucore.dylib``` to **Build Phases > Link Binary with Libraries**
+When publishing to iOS, add ```libicucore.dylib``` to **Build Phases > Link Binary with Libraries** in the Xcode project.
