@@ -10,7 +10,7 @@ In your UIApplicationDelegate initialize Rivus SDK and optionally turn on loggin
 -​­ (​BOOL​)application:(​UIApplication​*)application didFinishLaunchingWithOptions:(​NSDictionary *)launchOptions {
 
     ​// Override point for customization after application launch.
-    ​RMISDK​*sdk = [​RMISDK​​sdkWithPublisherID​:​@"537400488"​​andAppName​:​@"ZenTigers" andTargetingData​:​nil askUser:NO​];
+    ​RMISDK​*sdk = [​RMISDK​​sdkWithPublisherID​:​@"538020539"​​andAppName​:​@"ZenTigers" andTargetingData​:​nil askUser:NO​];
     [sdk ​setLogLevel​:​RMISDKLogLevelBasic​]; ​// optionally set logging, default is RMISDKLogLevelOff
 
     ​// other code ...
@@ -19,7 +19,7 @@ In your UIApplicationDelegate initialize Rivus SDK and optionally turn on loggin
 
 ```
 
-That's it! When the Rivus SDK is initialized, the SDK starts video caching in a low priority background queue. Depending on the network connection quality, the SDK is ready to service in 3 to 10 seconds.
+That's it! When the Rivus SDK is initialized, the SDK starts video caching in a low priority background queue. Depending on the network connection quality, the SDK is ready to service in 3 to 10 seconds. Please note that 538020539 is a test Publisher Id and it'll provide 100% fill rate.
 
 Next Steps
 ----------
