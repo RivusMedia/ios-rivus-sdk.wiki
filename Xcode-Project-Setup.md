@@ -12,6 +12,7 @@ Add the following frameworks to **Build Phases > Link Binary with Libraries**
 - AVFoundation
 - CoreImage
 - CoreGraphics
+- CoreLocation
 - CoreMedia
 - CoreTelephony (required for Reporting)
 - MediaPlayer
