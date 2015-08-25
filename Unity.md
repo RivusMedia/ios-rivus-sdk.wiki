@@ -10,7 +10,7 @@ From the **Assets > Import Package > Custom Package ...** import the downloaded 
 
 #### 3. Pre-fab
 
-Drag Rivus Pre-fab into the Scene. Configure PubID, AppName, and LogLevel.
+Drag Rivus Pre-fab into the Scene. Configure PubID, AppName, and LogLevel. For testing purposes, 538020539 may be used for PubID.
 
 ![Pre-fab](https://s3-us-west-1.amazonaws.com/rivus/UnityInstructions1.png)
 
