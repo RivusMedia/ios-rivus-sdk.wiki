@@ -1,4 +1,4 @@
-#### 1. Add Framework and Bundle 
+#### 1. Add Framework 
 
 Download the SDK folder and drag it onto your Xcode project target
 
