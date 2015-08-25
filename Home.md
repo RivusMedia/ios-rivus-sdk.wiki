@@ -15,4 +15,4 @@ Rivus iOS SDK is available for native iOS apps, Cocos2D-X 2.2.6, Cocos2D-X 3.6, 
 
 Please follow the links on the right for detailed description of each step.
 
-At the moment we are in closed beta. If you don't have a publisher id, please reach out to Elise <elise@rivusmedia.com> to have that setup.  
+At the moment we are in closed beta. If you don't have a publisher id, please reach out to Elise <elise@rivusmedia.com> to have that setup. To test your integration, please use 538020539 for ```Publisher Id``` 
