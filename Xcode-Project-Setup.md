@@ -1,6 +1,6 @@
 #### 1. Add Framework 
 
-Download the SDK folder and drag it onto your Xcode project target
+Download the SDK folder and drag RivusSDK.framework from it onto your Xcode project target
 
 ![Add Framework to Project](https://s3-us-west-1.amazonaws.com/rivus/Rivus-XCode-Screenshot-001.png)
 
